@@ -109,25 +109,22 @@ my-labo-workspace/
 export STARTERSLABO_DATA=/path/to/my-labo-workspace
 ```
 
-### Phoenix / Nexus (Francis)
+### Phoenix / Nexus (optional private vault)
 
-Canonical flat files live in the Phoenix vault (not in the public skill repos):
+Some users keep flat files under a personal vault, e.g.:
 
 ```text
-Phoenix/nexus/starterslabo/
+…/nexus/starterslabo/
   starterslabo.yaml
-  README.md
-  README.ai.md
-  export/                 # Rapport CSVs
-  books/                  # Beancount ledger
+  export/
+  books/
 ```
 
 ```bash
-export STARTERSLABO_CONFIG=/Users/francis/Development/Phoenix/nexus/starterslabo/starterslabo.yaml
-# or run commands with cwd under Phoenix/ so parent-walk finds the yaml
+export STARTERSLABO_CONFIG=/absolute/path/to/nexus/starterslabo/starterslabo.yaml
 ```
 
-Skills stay cloneable under `StartersLabo/.cursor/skills/…` or `~/.cursor/skills/…`. Only **data** moves to Nexus.
+Skills stay cloneable anywhere. Only **data** lives in the vault. This is an integration pattern — **not required** to use the skills.
 
 ---
 
@@ -139,7 +136,7 @@ Skills stay cloneable under `StartersLabo/.cursor/skills/…` or `~/.cursor/skil
 | `starterslabo.yaml.example` | Real `starterslabo.yaml` if it embeds home paths you care about (optional) |
 | — | `scripts/.env` |
 
-Gitignore the data folders in *your* data repo. The Phoenix folder ships a `.gitignore` for `export/` and generated books artefacts.
+Gitignore the data folders in *your* data repo (CSVs, generated ledger files).
 
 ---
 

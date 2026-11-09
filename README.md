@@ -156,6 +156,8 @@ Never paste portal passwords or export CSVs into public issues/PRs.
 - [docs/OVERVIEW.md](docs/OVERVIEW.md) · [docs/PATHS.md](docs/PATHS.md)  
 - [starterslabo-beancount](https://github.com/c1sc0c0/starterslabo-beancount) — CSV → Beancount  
 - [starterslabo-skills](https://github.com/c1sc0c0/starterslabo-skills) — index of all skills  
+- [starterslabo-costs](https://github.com/c1sc0c0/starterslabo-costs) — onkostennota  
+- [starterslabo-km](https://github.com/c1sc0c0/starterslabo-km) — kilometervergoeding Excel  
 - [starterlabo-invoices](https://github.com/c1sc0c0/starterlabo-invoices) — verkoopfactuur drafts  
 - [starterslabo-expenses](https://github.com/c1sc0c0/starterslabo-expenses) — aankoopfactuur SL  
 - [starterslabo-faq](https://github.com/c1sc0c0/starterslabo-faq) — crawl portal FAQ  
